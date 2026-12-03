@@ -1,4 +1,4 @@
-# Geotechnical Designer — Portfolio
+# Geotechnical Engineer and Designer  
 
 Geotechnical engineer based in Algiers, Algeria. This repository showcases **selected extracts** of work: numerical analyses (PLAXIS 2D, GEO5), construction-sequence drawings, site engineering, and my Master's thesis.
 
