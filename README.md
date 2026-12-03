@@ -48,6 +48,9 @@ Excavated slope checked with **GEO5 (Bishop)** and **PLAXIS 2D (φ-c reduction)*
 ### 3. [`drtc-solterra/pv2-pile-wall/`](drtc-solterra/pv2-pile-wall) — HEB140 pile wall + shotcrete shaft
 Plan view of Ø300 piles and capping beam, with construction sequences (phases 1 and 2) — drawing extract without title block.
 
+### 3b. [`drtc-solterra/tunnel-in-mine-geotechnical-longitudinal-profile.pdf`](drtc-solterra/tunnel-in-mine-geotechnical-longitudinal-profile.pdf) — Geotechnical longitudinal profile, mined tunnel
+Longitudinal section of the mined tunnel (PK 38+558 to PK 38+920, between Trois-Horloges and Taleb Abderrahmane stations): 6 cored boreholes (SC09–SC14) and pressuremeter tests (SP09–SP14), lithological units (fill, alluvium, weathered/fractured schist, marls, fractured limestone), water table, tunnel alignment, and the table of design parameters (φ, c, E, ν, qu, GSI, mi). Title block removed.
+
 ### 4. [`master-thesis/`](master-thesis) — Master's thesis (extracts and summary)
 *Geological and geotechnical study of slope instabilities on the northern bypass of Draâ-Essamar, Médéa.* GIS maps (ArcGIS), Google Earth, PLAXIS results and a synthesis. The full thesis is not published.
 
@@ -55,4 +58,4 @@ Plan view of Ø300 piles and capping beam, with construction sequences (phases 1
 PLAXIS 2D/3D · GEO5 · AutoCAD · Civil 3D · ArcGIS Pro · Excel · Eurocode 7 · Slope stability · Geotechnical & geophysical investigation
 
 ## Contact
-GitHub: [@Aissa8A](https://github.com/Aissa8A)
+LinkedIn: [Abdelhadi Aissaoui](https://www.linkedin.com/in/aissaoui-abdelhadi/)

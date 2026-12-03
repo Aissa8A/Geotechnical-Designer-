@@ -27,6 +27,20 @@ MSc Engineering Geology & Geotechnics — USTHB, defended 10/07/2025 — carried
 
 **Conclusion.** Groundwater is the critical factor: several slopes fall below 1.5 once saturated. Combining reprofiling, geotextiles, gabions and drainage brings the critical sections to acceptable safety factors.
 
+## Geotechnical investigation
+
+**Borehole layout on the study area** (ArcGIS map over satellite imagery): three road sections investigated by cored boreholes — Section 1 (PK 7+425 – 8+400, SC1–SC4), Section 2 (PK 6+650 – 7+060, SC1–SC6) and Section 3 (PK 4+600 – 5+250, SC1–SC4).
+
+![Borehole layout](figures/13_borehole_layout_three_sections.jpg)
+
+**Lithological cross-sections, Section 1** (SE → NW): a thin layer of topsoil, then plastic **clay** (about 5 to 25 m thick, thickening towards the SE), overlying **marl** at depth.
+
+![Lithological cross-sections](figures/14_lithological_cross_sections_section1.jpg)
+
+**Dynamic penetration tests (6 profiles)**: the penetration resistance Rd separates two horizons — soft **clay** (Rd ≈ 20–90 bars) down to about 2.5 m, then **marl** (Rd ≈ 50–320 bars) with resistance increasing with depth.
+
+![Dynamic penetration profiles](figures/15_dynamic_penetration_profiles.jpg)
+
 ## Figures
 
 **GIS (ArcGIS) and Google Earth**
