@@ -31,8 +31,17 @@ Cross-section of a temporary-lined cavern next to a braced shaft: shotcrete lini
 | `06_plastic_points` | Failure / tension cut-off points |
 | `07_model_connectivity_plot` | Model geometry (shaft, struts, tunnel) |
 
-### 2. [`drtc-solterra/slope-stability-station-jardin/`](drtc-solterra/slope-stability-station-jardin) — 30° slope stability (Jardin station)
-Excavated slope checked with **GEO5 (Bishop)** and **PLAXIS 2D (φ-c reduction)**. Soil nailing: Ø32 mm bars, L = 8 m, 10° inclination, 1 m spacing, shotcrete facing. Required FS: 1.50 (permanent) / 1.10 (seismic).
+### 2. [`drtc-solterra/slope-and-excavation-stability/`](drtc-solterra/slope-and-excavation-stability) — Two distinct cases: **slope** and **excavation**
+Two different geometries were analysed on the same ground profile. They are kept separate on purpose:
+
+| | **A. Slope** (natural/cut slope, no vertical cut) | **B. Excavation** (vertical cut, supported) |
+|---|---|---|
+| Geometry | Inclined ground surface forming a slope down to a lower platform | ~8 m deep vertical excavation, excavated in levels |
+| Support | None — stability of the slope itself | Soil nailing: Ø32 mm bars, L = 8 m, 10° inclination, 1 m spacing, 20 cm shotcrete facing |
+| Software | PLAXIS 2D (finite elements) | GEO5 (Bishop, staged analysis) + PLAXIS 2D |
+| Files | [`slope/`](drtc-solterra/slope-and-excavation-stability/slope) — total displacements (max 33.9 mm), incremental displacements | [`excavation/`](drtc-solterra/slope-and-excavation-stability/excavation) — total displacements (max 47.4 mm), incremental displacements (φ-c reduction) |
+
+**B. Excavation — GEO5 staged results** (required FS: 1.50 permanent / 1.10 seismic):
 
 | Stage | FS | Result |
 |---|---|---|
@@ -44,6 +53,9 @@ Excavated slope checked with **GEO5 (Bishop)** and **PLAXIS 2D (φ-c reduction)*
 | 2nd nail row | 1.58 | OK |
 | Excavation, last level | 1.57 | OK |
 | Seismic (Kh = 0.09, Kv = 0.045) | 1.45 (> 1.10) | OK |
+| Site case (without nails) | 1.04 | Not OK |
+
+The sequence shows why each excavation level must be followed by its nail row: the factor of safety drops below 1.50 after every excavation and is only restored once the nails are installed.
 
 ### 3. [`drtc-solterra/pv2-pile-wall/`](drtc-solterra/pv2-pile-wall) — HEB140 pile wall + shotcrete shaft
 Plan view of Ø300 piles and capping beam, with construction sequences (phases 1 and 2) — drawing extract without title block.
